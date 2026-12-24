@@ -1,0 +1,27 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f766e, #34d399);
+  font-family: Arial, sans-serif;
+}
+.planner {
+  width: 100%;
+  max-width: 480px;
+  padding: 28px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+h1 { color: #0f766e; }
+.btn-primary { background: #0f766e; border-color: #0f766e; }
+.btn-primary:hover { background: #115e59; border-color: #115e59; }
+.filter { border-radius: 20px; margin: 0 3px; }
+.filter.active, .filter:hover { background: #0f766e; border-color: #0f766e; color: white; }
+#list { padding: 0; list-style: none; text-align: left; }
+.done { text-decoration: line-through; color: gray; }
+.task-text { flex: 1; word-break: break-word; }
